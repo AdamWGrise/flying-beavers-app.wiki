@@ -1,5 +1,4 @@
-### Team Project Folder
-[Adam's Google Drive](https://drive.google.com/drive/folders/14FJfZ9U9lkZ0n8m8rlxBCY_bvT9epuS_?usp=sharing)
+### [Team Project Folder on Adam's Google Drive](https://drive.google.com/drive/folders/14FJfZ9U9lkZ0n8m8rlxBCY_bvT9epuS_?usp=sharing)
 
 #### UI / UX Resources and Ideas
 * [Calm UI](http://www.urbanui.com/calmui/template/demo/horizontal-default/index.html)
