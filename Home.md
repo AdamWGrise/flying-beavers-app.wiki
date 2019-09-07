@@ -1,6 +1,10 @@
 ### Team Project Folder
 [Adam's Google Drive](https://drive.google.com/drive/folders/14FJfZ9U9lkZ0n8m8rlxBCY_bvT9epuS_?usp=sharing)
 
+#### UI / UX Resources and Ideas
+* [Calm UI](http://www.urbanui.com/calmui/template/demo/horizontal-default/index.html)
+* [Lexa Theme](https://themesbrand.com/lexa/html/vertical/index.html)
+
 #### Ideas and considerations for our Family Planner App:
 * Calendar (Google Calendar API)
 * Shared To-Do List
