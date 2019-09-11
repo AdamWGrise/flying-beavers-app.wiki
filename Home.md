@@ -5,7 +5,7 @@
 * [Lexa Theme](https://themesbrand.com/lexa/html/vertical/index.html)
 
 #### Ideas and considerations for our Family Planner App:
-* Calendar (Google Calendar API)
+* Calendar (Possibly the Google Calendar API to allow calendar sync)
 * Shared Shopping List(s) 
 * Emergency Information
 * Passport / JSON Web Tokens
