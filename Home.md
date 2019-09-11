@@ -6,14 +6,16 @@
 
 #### Ideas and considerations for our Family Planner App:
 * Calendar (Google Calendar API)
-* Shared To-Do List
-* Shared Shopping List(s) (InstaCart; [Shipt, Target](https://www.target.com/c/shipt/-/N-t4bob); [Shipt, Target Grocery](https://www.shipt.com/target-se/?&gclid=EAIaIQobChMI-r_Poqq_5AIVaf7jBx3N5wClEAAYASAAEgLftfD_BwE))
+* Shared Shopping List(s) 
 * Emergency Information
 * Passport / JSON Web Tokens
 
 #### Some Nice-To-Haves
-* Slack integration
-* Meal Planning
+* Meal Planning (Note from Allison 9/10: There are some USDA APIs to assist with finding groceries, but the APIs are clunky)
+* Shared To-Do List
+* Grocery/Online Ordering integration (InstaCart; [Shipt, Target](https://www.target.com/c/shipt/-/N-t4bob); [Shipt, Target Grocery](https://www.shipt.com/target-se/?&gclid=EAIaIQobChMI-r_Poqq_5AIVaf7jBx3N5wClEAAYASAAEgLftfD_BwE))
+* Slack/Chat applet ([Example](https://www.cometchat.com/tutorials/build-a-customer-support-live-chat-widget-with-react/))
 * Gift exchanges
 * News / communication / social media components
 * Google / Alexa / Smart Home components
+* Home security components
