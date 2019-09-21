@@ -1,5 +1,7 @@
 ### [Team Project Folder on Adam's Google Drive](https://drive.google.com/drive/folders/14FJfZ9U9lkZ0n8m8rlxBCY_bvT9epuS_?usp=sharing)
 
+##### Note: v45 on Heroku is the latest working version, for reverting purposes.
+
 #### [App page on Heroku](https://dashboard.heroku.com/apps/family-manager-fb)
 #### [Live application on Heroku](https://family-manager-fb.herokuapp.com/)
 
