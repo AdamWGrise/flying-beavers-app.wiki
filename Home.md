@@ -4,6 +4,7 @@
 
 #### [App page on Heroku](https://dashboard.heroku.com/apps/family-manager-fb)
 #### [Live application on Heroku](https://family-manager-fb.herokuapp.com/)
+#### [PowerPoint Presentation - Click this link to edit](https://drive.google.com/open?id=1rlacQira1JS4041EqiPa0o6eKVfvbyn-)
 
 #### UI / UX Resources and Ideas
 * [Calm UI](http://www.urbanui.com/calmui/template/demo/horizontal-default/index.html)
